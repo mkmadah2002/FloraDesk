@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="stylesheet" href="src/style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>floradesk</title>
+</head>
+
+<body>
+  <div class="flex">
+    <aside class="h-screen w-1/4 bg-green-950 ">
+      <div class="p-4">
+        <div>
+          <span class="text-2xl text-white">floradesk</span>
+        </div>
+        <ul class="mt-4">
+          <li class="p-2 text-white"><a href="#dashbord">dashbord</a></li>
+          <li class="p-2 text-white"><a href="#inventaire">inventaire</a></li>
+          <li class="p-2 text-white">link3</li>
+        </ul>
+      </div>
+
+    </aside>
+    <main class="w-3/4 h-screen  p-2 overflow-auto " >
+      <section id="dashbord">
+        <div class="mt-4 p-4">
+         <h2 class="font-mono text-green-800 text-3xl">Dashbord</h2> 
+      </div>
+        <div class="p-4 grid grid-cols-3 gap-4 text-white" >
+        <article class=" rounded-2xl h-30 bg-green-800">
+          <div class="p-4">
+            <h3>titre</h3>
+            <p class="text-2xl ">stat</p>
+          </div>
+        </article>
+        <article class=" rounded-2xl h-30 bg-green-800">
+          <div class="p-4">
+            <h3 class="">titre</h3>
+            <p class="text-2xl ">stat</p>
+          </div>
+        </article>
+        <article class=" rounded-2xl h-30 bg-green-800">
+          <div class="p-4">
+            <h3 class="">titre</h3>
+            <p class="text-2xl ">stat</p>
+          </div>
+        </article>
+        <!-- weather card -->
+        <article class="rounded-2xl bg-green-800 col-span-3 ">
+          <div class="p-5">
+            <!-- selecter le vile  -->
+            <div class="flex justify-between  ">
+              <select name="vile" id="vile">
+                <option value="vile">vile</option>
+              </select>
+              <p id="time">
+                ss
+              </p>
+            </div>
+            <div>
+            </div>
+            <!--image de wither-->
+            <div class="h-50">
+              <img class="w-full h-full" src="src/assets/weather-svgrepo-com.svg" alt="cloudy">
+            </div>
+            <!-- info -->
+            <div class="flex justify-between">
+              <div>
+                <!--wind-->
+                <div class="flex gap-2">
+                  <div class="h-5 w-5">
+                    <img class="h-full w-full" src="src/assets/wind-svgrepo-com.svg" alt="wind">
+                  </div>
+                  <p class="block">wind </p>
+                </div>
+                <!-- precipitation -->
+                <div class="flex gap-2">
+                  <div class="h-5 w-5">
+                    <img class="h-full w-full" src="src/assets/rain-svgrepo-com.svg" alt="precipitation">
+                  </div>
+                  <p >precipitation </p>
+                </div>
+
+                <!--Humidité  -->
+                <div class="flex gap-2">
+                  <div class="h-5 w-5">
+                    <img class="h-full w-full" src="src/assets/humidity-svgrepo-com.svg" alt="Humidité">
+                  </div>
+                  <p >Humidité </p>
+                </div>
+                
+              </div>
+              <div>
+                <p class="text-5xl">50°</p>
+              </div>
+            </div>
+
+
+          </div>
+        </article>
+      </div>
+      </section>
+      <section id="inventaire">
+        <div class="mt-4 p-4">
+         <h2 class="font-mono text-green-950 text-3xl">Inventaire</h2> 
+        </div>
+        <div class="flex justify-center content-center">
+          <div class="flex justify-between w-3/4 p-4">
+          <select id="catigory">
+            <option value="catigory">catigory</option>
+          </select>
+          <input type="text" class="border rounded-2xl" placeholder="search" id="search">
+          <select name="" id="tri">
+            <option value="tri">tri</option>
+          </select>
+          <button class=" text-white bg-green-800 px-4 py-2 rounded-xl hover:bg-green-900 ">
+            add
+          </button>
+        </div>
+        </div>
+        <div class="grid grid-cols-3 gap-4 p-4">
+          
+          <article class=" border rounded-2xl ">
+            <div class="h-50">
+              <img class="w-full h-full rounded-2xl" src="https://images.unsplash.com/photo-1515586000433-45406d8e6662?auto=format&fit=crop&w=600&q=80" alt="">
+            </div>
+            <div class="p-4">
+              <p>name/scientificName : </p>
+              <p>prix : </p>
+              <p>category : </p>
+              <p>quantity :</p>
+            </div>
+            <div class="p-4 flex justify-around">
+              <button>
+              modifier
+              </button>
+               <button>
+              supprimer
+              </button>
+            </div>
+          </article><article class=" border rounded-2xl ">
+            <div class="h-50">
+              <img class="w-full h-full rounded-2xl" src="https://images.unsplash.com/photo-1515586000433-45406d8e6662?auto=format&fit=crop&w=600&q=80" alt="">
+            </div>
+            <div class="p-4">
+              <p>name/scientificName : </p>
+              <p>prix : </p>
+              <p>category : </p>
+              <p>quantity :</p>
+            </div>
+            <div class="p-4 flex justify-around">
+              <button>
+              modifier
+              </button>
+               <button>
+              supprimer
+              </button>
+            </div>
+          </article><article class=" border rounded-2xl ">
+            <div class="h-50">
+              <img class="w-full h-full rounded-2xl" src="https://images.unsplash.com/photo-1515586000433-45406d8e6662?auto=format&fit=crop&w=600&q=80" alt="">
+            </div>
+            <div class="p-4">
+              <p>name/scientificName : </p>
+              <p>prix : </p>
+              <p>category : </p>
+              <p>quantity :</p>
+            </div>
+            <div class="p-4 flex justify-around">
+              <button>
+              modifier
+              </button>
+               <button>
+              supprimer
+              </button>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
