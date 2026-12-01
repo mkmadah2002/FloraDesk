@@ -1,9 +1,8 @@
 
-import getData from "./httprequst/getData"
 
-const afficherCard = async ()=>{
-    const plants = await getData();
+const afficherCard = (plants)=>{
     const cardContner = document.getElementById("cardContner");
+    cardContner.innerHTML=""
     plants.forEach(plant => {
       cardContner.appendChild(card(plant,plant.quantity<=5))      
     });    

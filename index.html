@@ -10,8 +10,20 @@
 </head>
 
 <body>
+  <nav class="sticky top-0 left-0 w-full z-1 bg-green-950 lg:hidden" >
+    <div class="p-4 flex justify-between content-center">
+        <div class="">
+          <span class="text-2xl text-white">floradesk</span>
+        </div>
+        
+        <ul class="mt-4 flex">
+          <li class="px-2 text-white"><a href="#dashbord">dashbord</a></li>
+          <li class="px-2 text-white"><a href="#inventaire">inventaire</a></li>
+        </ul>
+      </div>
+  </nav>
   <div class="flex">
-    <aside class="h-screen sm:w-0 lg:w-1/4 bg-green-950 ">
+    <aside class="h-screen w-0 lg:w-1/4 bg-green-950 ">
       <div class="p-4">
         <div class="mb-4">
           <span class="text-2xl text-white">floradesk</span>
@@ -24,121 +36,193 @@
       </div>
 
     </aside>
-    <main class="w-full h-screen bg-green-100 p-2 overflow-auto " >
+    <main class="w-full h-screen bg-green-100 p-2 overflow-auto ">
       <section id="dashbord">
         <div class="mt-4 p-4">
-         <h2 class="font-mono text-green-950 text-3xl">Dashbord</h2> 
-      </div>
-        <div class="p-4 grid sm:grid-cols-1 lg:grid-cols-3 gap-4 text-white" >
-        <article class=" rounded-2xl h-30 bg-green-800">
-          <div class="p-4">
-            <h3>titre</h3>
-            <p class="text-2xl ">stat</p>
-          </div>
-        </article>
-        <article class=" rounded-2xl h-30 bg-green-800">
-          <div class="p-4">
-            <h3 class="">titre</h3>
-            <p class="text-2xl ">stat</p>
-          </div>
-        </article>
-        <article class=" rounded-2xl h-30 bg-green-800">
-          <div class="p-4">
-            <h3 class="">titre</h3>
-            <p class="text-2xl ">stat</p>
-          </div>
-        </article>
-        <!-- weather card -->
-        <article class="rounded-2xl bg-green-800 lg:col-span-3 ">
-          <div class="p-5">
-            <!-- selecter le vile  -->
-            <div class="flex justify-between  ">
-              <select name="vile" id="vile">
-                <option value="vile">vile</option>
-              </select>
-              <p id="time">
-                ss
-              </p>
+          <h2 class="font-mono text-green-950 text-3xl">Dashbord</h2>
+        </div>
+        <div class="p-4 grid grid-cols-1 lg:grid-cols-3 gap-4 text-white">
+          <article class=" rounded-2xl h-30 bg-green-800">
+            <div class="p-4">
+              <h3>titre</h3>
+              <p class="text-2xl ">stat</p>
             </div>
-            <div>
+          </article>
+          <article class=" rounded-2xl h-30 bg-green-800">
+            <div class="p-4">
+              <h3 class="">titre</h3>
+              <p class="text-2xl ">stat</p>
             </div>
-            <!--image de wither-->
-            <div class="h-50">
-              <img class="w-full h-full" src="src/assets/weather-svgrepo-com.svg" alt="cloudy">
+          </article>
+          <article class=" rounded-2xl h-30 bg-green-800">
+            <div class="p-4">
+              <h3 class="">titre</h3>
+              <p class="text-2xl ">stat</p>
             </div>
-            <!-- info -->
-            <div class="flex justify-between">
-              <div>
-                <!--wind-->
-                <div class="flex gap-2">
-                  <div class="h-5 w-5">
-                    <img class="h-full w-full" src="src/assets/wind-svgrepo-com.svg" alt="wind">
-                  </div>
-                  <p class="block">wind </p>
-                </div>
-                <!-- precipitation -->
-                <div class="flex gap-2">
-                  <div class="h-5 w-5">
-                    <img class="h-full w-full" src="src/assets/rain-svgrepo-com.svg" alt="precipitation">
-                  </div>
-                  <p >precipitation </p>
-                </div>
-
-                <!--Humidité  -->
-                <div class="flex gap-2">
-                  <div class="h-5 w-5">
-                    <img class="h-full w-full" src="src/assets/humidity-svgrepo-com.svg" alt="Humidité">
-                  </div>
-                  <p >Humidité </p>
-                </div>
-                
+          </article>
+          <!-- weather card -->
+          <article class="rounded-2xl bg-green-800 lg:col-span-3 ">
+            <div class="p-5">
+              <!-- selecter le vile  -->
+              <div class="flex justify-between  ">
+                <select name="vile" id="vile">
+                  <option value="vile">vile</option>
+                </select>
+                <p id="time">
+                  ss
+                </p>
               </div>
               <div>
-                <p class="text-5xl">50°</p>
               </div>
+              <!--image de wither-->
+              <div class="h-50">
+                <img class="w-full h-full" src="src/assets/weather-svgrepo-com.svg" alt="cloudy">
+              </div>
+              <!-- info -->
+              <div class="flex justify-between">
+                <div>
+                  <!--wind-->
+                  <div class="flex gap-2">
+                    <div class="h-5 w-5">
+                      <img class="h-full w-full" src="src/assets/wind-svgrepo-com.svg" alt="wind">
+                    </div>
+                    <p class="block">wind </p>
+                  </div>
+                  <!-- precipitation -->
+                  <div class="flex gap-2">
+                    <div class="h-5 w-5">
+                      <img class="h-full w-full" src="src/assets/rain-svgrepo-com.svg" alt="precipitation">
+                    </div>
+                    <p>precipitation </p>
+                  </div>
+
+                  <!--Humidité  -->
+                  <div class="flex gap-2">
+                    <div class="h-5 w-5">
+                      <img class="h-full w-full" src="src/assets/humidity-svgrepo-com.svg" alt="Humidité">
+                    </div>
+                    <p>Humidité </p>
+                  </div>
+
+                </div>
+                <div>
+                  <p class="text-5xl">50°</p>
+                </div>
+              </div>
+
+
             </div>
-
-
-          </div>
-        </article>
-      </div>
+          </article>
+        </div>
       </section>
       <section id="inventaire">
         <div class="mt-4 p-4">
-         <h2 class="font-mono text-green-950 text-3xl">Inventaire</h2> 
+          <h2 class="font-mono text-green-950 text-3xl">Inventaire</h2>
         </div>
         <div class="flex justify-center content-center">
           <div class="flex justify-between w-3/4 p-4">
-          <select id="catigory">
-            <option value="catigory">catigory</option>
-          </select>
-          <input type="text"  class="border rounded-2xl placeholder:text-center" placeholder="search" id="search">
-          <select name="" id="tri">
-            <option value="tri">tri</option>
-          </select>
-          <button class=" text-white bg-green-800 px-4 py-2 rounded-xl hover:bg-green-900 ">
-            add
-          </button>
-        </div>
+            <select id="catigory">
+              <option value="catigory">catigory</option>
+            </select>
+            <input type="text" class="border rounded-2xl text-center placeholder:text-center" placeholder="search"
+              id="search">
+            <select name="" id="tri">
+              <option value="tri">tri</option>
+            </select>
+            <button class=" text-white bg-green-800 px-4 py-2 rounded-xl hover:bg-green-900 ">
+              add
+            </button>
+          </div>
         </div>
         <div class="grid sm:grid-cols-1 lg:grid-cols-3 gap-4 p-4" id="cardContner">
-          
-          
+
+
         </div>
       </section>
     </main>
   </div>
 
-  <div class="fixed top-0 left-0 w-full h-screen p-4 bg-black/50" id="modalsuppression">
-          <div class=" mt-20 max-w-lg mx-auto space-y-4 bg-white  p-4 " name="formdajute">
-            <h3 class="text-center text-4xl">es-tu sûr</h3>
-            <p class="text-center text-gray-400">L'opération de suppression sera définitive.</p>
-            <div class="flex justify-center gap-4">
-              <button class="bg-gray-400 px-4 py-2 rounded-2xl hover:bg-gray-500">Annuler</button>
-              <button class="bg-red-500 px-4 py-2 rounded-2xl hover:bg-red-600" >Oui</button>
-            </div>
-          </div>
+
+  <div class=" hidden fixed top-0 left-0 w-full h-screen bg-black/50" id="formdajute">
+    <form class=" relative max-w-lg mx-auto space-y-4 bg-white  p-4 " name="formdajute">
+      <div class="absolute top-0 right-1 w-full  flex flex-row-reverse">
+        <div></div>
+        <button type="button" class=" hover:text-red-600 px-1 text-2xl" id="showForm">X</button>
+      </div>
+      <div class="flex gap-1">
+        <div class="w-2/4">
+          <label for="name" class="block mb-2 text-sm font-medium text-heading">name</label>
+          <input type="text" id="name" name="name"
+            class="bg-neutral-secondary-medium border border-default-medium text-heading text-sm rounded-base focus:ring-brand focus:border-brand block w-full px-2.5 py-2 shadow-xs placeholder:text-body"
+            placeholder="" />
+          <p class="text-sm text-red-600"></p>
         </div>
+        <div class="w-2/4">
+          <label for="scientificName" class="block mb-2 text-sm font-medium text-heading op">scientificName</label>
+          <input type="text" id="scientificName" name="scientificName"
+            class=" w-full bg-neutral-secondary-medium border border-default-medium text-heading text-sm rounded-base focus:ring-brand focus:border-brand block px-2.5 py-2 shadow-xs placeholder:text-body"
+            placeholder="" />
+          <p class="text-sm text-red-600"></p>
+        </div>
+      </div>
+      <div>
+        <label for="prix" class="block mb-2.5 text-sm font-medium text-heading">prix</label>
+        <input type="number" id="prix" name="prix"
+          class="bg-neutral-secondary-medium border border-default-medium text-heading text-sm rounded-base focus:ring-brand focus:border-brand block w-full px-2.5 py-2 shadow-xs placeholder:text-body" />
+        <p class="text-sm text-red-600"></p>
+      </div>
+      <div>
+        <label for="quantity" class="block mb-2.5 text-sm font-medium text-heading">quantity</label>
+        <input type="number" id="quantity" name="quantity"
+          class="bg-neutral-secondary-medium border border-default-medium text-heading text-sm rounded-base focus:ring-brand focus:border-brand block w-full px-2.5 py-2 shadow-xs placeholder:text-body" />
+        <p class="text-sm text-red-600"></p>
+      </div>
+      <div>
+        <label for="category" class="block mb-2 text-sm font-medium text-heading op">category</label>
+        <input type="text" id="category" name="category"
+          class=" w-full bg-neutral-secondary-medium border border-default-medium text-heading text-sm rounded-base focus:ring-brand focus:border-brand block px-2.5 py-2 shadow-xs placeholder:text-body"
+          placeholder="" />
+        <p class="text-sm text-red-600"></p>
+      </div>
+      <div>
+        <label for="exposition" class="block mb-2 text-sm font-medium text-heading op">exposition</label>
+        <select id="exposition" name="exposition"
+          class=" w-full bg-neutral-secondary-medium border border-default-medium text-heading text-sm rounded-base focus:ring-brand focus:border-brand block px-2.5 py-2 shadow-xs placeholder:text-body">
+          <option value="Plein soleil">Plein soleil</option>
+          <option value="Plein soleil">Lumière indirecte</option>
+          <option value="Plein soleil">Mi-ombre</option>
+          <option value="Plein soleil">Ombre</option>
+        </select>
+        <p class="text-sm text-red-600"></p>
+      </div>
+      <div>
+        <label for="watering" class="block mb-2 text-sm font-medium text-heading op">watering</label>
+        <select id="watering" name="watering"
+          class=" w-full bg-neutral-secondary-medium border border-default-medium text-heading text-sm rounded-base focus:ring-brand focus:border-brand block px-2.5 py-2 shadow-xs placeholder:text-body">
+          <option value="Plein soleil">Faible</option>
+          <option value="Plein soleil">Modéré</option>
+          <option value="Plein soleil">Fréquent</option>
+        </select>
+        <p class="text-sm text-red-600"></p>
+      </div>
+      <div>
+        <button class="px-4 py-2 bg-green-900"> ajuter</button>
+      </div>
+    </form>
+  </div>
+
+
+  <!--  conferamtion  -->
+  <div class="hidden fixed top-0 left-0 w-full h-screen p-4 bg-black/50" id="modalsuppression">
+    <div class=" mt-20 max-w-lg mx-auto space-y-4 bg-white p-4 ">
+      <h3 class="text-center text-4xl">es-tu sûr</h3>
+      <p class="text-center text-gray-400">L'opération de suppression sera définitive.</p>
+      <div class="flex justify-center gap-4">
+        <button class="bg-gray-400 px-4 py-2 rounded-2xl hover:bg-gray-500" id="canclebtn">Annuler</button>
+        <button class="bg-red-500 px-4 py-2 rounded-2xl hover:bg-red-600" id="confirmer">Oui</button>
+      </div>
+    </div>
+  </div>
 
   <script type="module" src="/src/main.js"></script>
 </body>
