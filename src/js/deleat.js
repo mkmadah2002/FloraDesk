@@ -6,10 +6,11 @@ const showDeleat = (e)=>{
         const modalsuppression = document.getElementById("modalsuppression");
         modalsuppression.classList.remove("hidden")
         modalsuppression.setAttribute("data-id",id)
+        
     }
     
 }
-const hideDeleat = (e)=>{
+const hideDeleat = ()=>{
     
     const modalsuppression = document.getElementById("modalsuppression");
     modalsuppression.setAttribute("data-id","")
@@ -20,11 +21,11 @@ const deletePlant =(e,plants)=>{
     const id = e.target.closest("[data-id]").dataset.id
     plants.splice(plants.findIndex((plant)=>plant.id ===id),1);
     afficherCard(plants)
+    hideDeleat()
     
 }
-  
 
-const addClickL = (plants)=>{
+const addClickLsnerfordell = (plants)=>{
 
     const cardContner = document.getElementById("cardContner")
     const cancleBtn = document.getElementById("canclebtn")
@@ -34,4 +35,4 @@ const addClickL = (plants)=>{
     confirmer.addEventListener('click',(e)=> deletePlant(e,plants))
 }
 
-export default addClickL
+export default addClickLsnerfordell
