@@ -11,25 +11,25 @@
 
 <body>
   <div class="flex">
-    <aside class="h-screen w-1/4 bg-green-950 ">
+    <aside class="h-screen sm:w-0 lg:w-1/4 bg-green-950 ">
       <div class="p-4">
-        <div>
+        <div class="mb-4">
           <span class="text-2xl text-white">floradesk</span>
         </div>
+        <hr class="border-white">
         <ul class="mt-4">
           <li class="p-2 text-white"><a href="#dashbord">dashbord</a></li>
           <li class="p-2 text-white"><a href="#inventaire">inventaire</a></li>
-          <li class="p-2 text-white">link3</li>
         </ul>
       </div>
 
     </aside>
-    <main class="w-3/4 h-screen  p-2 overflow-auto " >
+    <main class="w-full h-screen bg-green-100 p-2 overflow-auto " >
       <section id="dashbord">
         <div class="mt-4 p-4">
-         <h2 class="font-mono text-green-800 text-3xl">Dashbord</h2> 
+         <h2 class="font-mono text-green-950 text-3xl">Dashbord</h2> 
       </div>
-        <div class="p-4 grid grid-cols-3 gap-4 text-white" >
+        <div class="p-4 grid sm:grid-cols-1 lg:grid-cols-3 gap-4 text-white" >
         <article class=" rounded-2xl h-30 bg-green-800">
           <div class="p-4">
             <h3>titre</h3>
@@ -49,7 +49,7 @@
           </div>
         </article>
         <!-- weather card -->
-        <article class="rounded-2xl bg-green-800 col-span-3 ">
+        <article class="rounded-2xl bg-green-800 lg:col-span-3 ">
           <div class="p-5">
             <!-- selecter le vile  -->
             <div class="flex justify-between  ">
@@ -112,7 +112,7 @@
           <select id="catigory">
             <option value="catigory">catigory</option>
           </select>
-          <input type="text" class="border rounded-2xl" placeholder="search" id="search">
+          <input type="text"  class="border rounded-2xl placeholder:text-center" placeholder="search" id="search">
           <select name="" id="tri">
             <option value="tri">tri</option>
           </select>
@@ -121,69 +121,27 @@
           </button>
         </div>
         </div>
-        <div class="grid grid-cols-3 gap-4 p-4">
+        <div class="grid sm:grid-cols-1 lg:grid-cols-3 gap-4 p-4" id="cardContner">
           
-          <article class=" border rounded-2xl ">
-            <div class="h-50">
-              <img class="w-full h-full rounded-2xl" src="https://images.unsplash.com/photo-1515586000433-45406d8e6662?auto=format&fit=crop&w=600&q=80" alt="">
-            </div>
-            <div class="p-4">
-              <p>name/scientificName : </p>
-              <p>prix : </p>
-              <p>category : </p>
-              <p>quantity :</p>
-            </div>
-            <div class="p-4 flex justify-around">
-              <button>
-              modifier
-              </button>
-               <button>
-              supprimer
-              </button>
-            </div>
-          </article><article class=" border rounded-2xl ">
-            <div class="h-50">
-              <img class="w-full h-full rounded-2xl" src="https://images.unsplash.com/photo-1515586000433-45406d8e6662?auto=format&fit=crop&w=600&q=80" alt="">
-            </div>
-            <div class="p-4">
-              <p>name/scientificName : </p>
-              <p>prix : </p>
-              <p>category : </p>
-              <p>quantity :</p>
-            </div>
-            <div class="p-4 flex justify-around">
-              <button>
-              modifier
-              </button>
-               <button>
-              supprimer
-              </button>
-            </div>
-          </article><article class=" border rounded-2xl ">
-            <div class="h-50">
-              <img class="w-full h-full rounded-2xl" src="https://images.unsplash.com/photo-1515586000433-45406d8e6662?auto=format&fit=crop&w=600&q=80" alt="">
-            </div>
-            <div class="p-4">
-              <p>name/scientificName : </p>
-              <p>prix : </p>
-              <p>category : </p>
-              <p>quantity :</p>
-            </div>
-            <div class="p-4 flex justify-around">
-              <button>
-              modifier
-              </button>
-               <button>
-              supprimer
-              </button>
-            </div>
-          </article>
+          
         </div>
       </section>
     </main>
   </div>
 
+  <div class="fixed top-0 left-0 w-full h-screen p-4 bg-black/50" id="modalsuppression">
+          <div class=" mt-20 max-w-lg mx-auto space-y-4 bg-white  p-4 " name="formdajute">
+            <h3 class="text-center text-4xl">es-tu sûr</h3>
+            <p class="text-center text-gray-400">L'opération de suppression sera définitive.</p>
+            <div class="flex justify-center gap-4">
+              <button class="bg-gray-400 px-4 py-2 rounded-2xl hover:bg-gray-500">Annuler</button>
+              <button class="bg-red-500 px-4 py-2 rounded-2xl hover:bg-red-600" >Oui</button>
+            </div>
+          </div>
+        </div>
+
   <script type="module" src="/src/main.js"></script>
 </body>
+
 
 </html>
