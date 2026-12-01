@@ -11,7 +11,7 @@ const afficherCard = (plants)=>{
 
 
 
-const card = ({id,image,name,scientificName,price,category,quantity},is)=>{
+const card = ({id,image,name,scientificName,price,category,quantity},isdone)=>{
     const article = document.createElement("article");
           article.className = "relative border border-gray-400 rounded-2xl";
           article.setAttribute("data-id",id)
@@ -58,7 +58,7 @@ const card = ({id,image,name,scientificName,price,category,quantity},is)=>{
          modBtn.id ="modifier";
     cardBtns.append(modBtn,supBtn)
 
-    if (is) {
+    if (isdone) {
       article.append(span,cardImg,cardBody,cardBtns)  
     }else{
       article.append(cardImg,cardBody,cardBtns)

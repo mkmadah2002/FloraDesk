@@ -142,7 +142,7 @@
     </main>
   </div>
 
-
+  <!--form d'ajute-->
   <div class=" hidden fixed top-0 left-0 w-full h-screen bg-black/50" id="formdajute">
     <form class=" relative max-w-lg mx-auto space-y-4 bg-white  p-4 " name="formdajute">
       <div class="absolute top-0 right-1 w-full  flex flex-row-reverse">
@@ -213,12 +213,12 @@
 
 
 
-
+  <!-- form de la modification-->
   <div class=" hidden fixed top-0 left-0 w-full h-screen bg-black/50" id="formod">
     <form class=" relative max-w-lg mx-auto space-y-4 bg-white  p-4 " name="formod">
       <div class="absolute top-0 right-1 w-full  flex flex-row-reverse">
         <div></div>
-        <button type="button" class=" hover:text-red-600 px-1 text-2xl" id="removeForm">X</button>
+        <button type="button" class=" hover:text-red-600 px-1 text-2xl" id="removemodForm">X</button>
       </div>
       <div class="flex gap-1">
         <div class="w-2/4">
@@ -259,10 +259,11 @@
         <label for="exposition" class="block mb-2 text-sm font-medium text-heading op">exposition</label>
         <select id="exposition" name="exposition"
           class=" w-full bg-neutral-secondary-medium border border-default-medium text-heading text-sm rounded-base focus:ring-brand focus:border-brand block px-2.5 py-2 shadow-xs placeholder:text-body">
+          <option value="">---chouis un type---</option>
           <option value="Plein soleil">Plein soleil</option>
-          <option value="Plein soleil">Lumière indirecte</option>
-          <option value="Plein soleil">Mi-ombre</option>
-          <option value="Plein soleil">Ombre</option>
+          <option value="Lumière indirecte">Lumière indirecte</option>
+          <option value="Mi-ombre">Mi-ombre</option>
+          <option value="Ombre">Ombre</option>
         </select>
         <p class="text-sm text-red-600"></p>
       </div>
@@ -270,9 +271,10 @@
         <label for="watering" class="block mb-2 text-sm font-medium text-heading op">watering</label>
         <select id="watering" name="watering"
           class=" w-full bg-neutral-secondary-medium border border-default-medium text-heading text-sm rounded-base focus:ring-brand focus:border-brand block px-2.5 py-2 shadow-xs placeholder:text-body">
-          <option value="Plein soleil">Faible</option>
-          <option value="Plein soleil">Modéré</option>
-          <option value="Plein soleil">Fréquent</option>
+          <option value="">---chouis un type---</option>
+          <option value="Faible">Faible</option>
+          <option value="Modéré">Modéré</option>
+          <option value="Fréquent">Fréquent</option>
         </select>
         <p class="text-sm text-red-600"></p>
       </div>

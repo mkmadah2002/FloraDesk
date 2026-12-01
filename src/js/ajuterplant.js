@@ -57,5 +57,5 @@ const formValid = () => {
     let isvalid = true
     return isvalid
 }
-
+export {formValid}
 export default addClickListenerForAdding;
