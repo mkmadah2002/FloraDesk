@@ -1,3 +1,4 @@
+
 import afficherCard from "./afficherCard";
 
 const showDeleat = (e)=>{
@@ -7,9 +8,9 @@ const showDeleat = (e)=>{
         modalsuppression.classList.remove("hidden")
         modalsuppression.setAttribute("data-id",id)
         
-    }
-    
+    }    
 }
+
 const hideDeleat = ()=>{
     
     const modalsuppression = document.getElementById("modalsuppression");

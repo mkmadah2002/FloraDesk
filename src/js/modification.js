@@ -30,7 +30,7 @@ const fillform=({id,name,scientificName,price,category,quantity,watering,exposit
 
 const modifierplant = (e,plants,form)=>{
     e.preventDefault()
-    if(formValid()){
+    if(formValid(form)){
         const modplant = plants.find((plant)=> plant.id === form.dataset.id )
     modplant.name = form.name.value;
     modplant.scientificName = form.scientificName.value

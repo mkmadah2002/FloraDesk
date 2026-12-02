@@ -36,7 +36,7 @@ const card = ({id,image,name,scientificName,price,category,quantity},isdone)=>{
                plantSinNma.textContent = `scientificName : ${scientificName}`;
 
          const plantPrice = document.createElement("p");
-               plantPrice.textContent = `prix : ${price}`;
+               plantPrice.textContent = `prix : ${price} Dh`;
          const plantCat = document.createElement("p");
                plantCat.textContent = `category : ${category}`;
          const plantQuantity = document.createElement("p");
