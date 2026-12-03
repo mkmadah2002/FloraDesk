@@ -1,9 +1,12 @@
 import afficherCard from "./afficherCard"
 
 const search =(e,plants)=>{
-    const filterdplants = plants.filter((plant)=>plant.name.toUpperCase().includes(e.target.value.toUpperCase()))
-    afficherCard(filterdplants)
-
+    if (e.target.value.toUpperCase()) {
+        const filterdplants = plants.filter((plant)=>plant.name.toUpperCase().includes(e.target.value.toUpperCase()))
+        afficherCard(filterdplants)
+    }else{
+        afficherCard(plants)
+    }
 
 }
 
