@@ -12,7 +12,7 @@
 <body>
   <nav class="sticky top-0 left-0 w-full z-1 bg-green-950 lg:hidden">
     <div class="p-4 flex justify-between content-center">
-      <div class="">
+      <div >
         <span class="text-2xl text-white">floradesk</span>
       </div>
 
@@ -45,26 +45,40 @@
             <div class="p-4">
               <h3>Nombre total de références</h3>
               <p class="text-2xl" id="totalderéf">
-                <div class="h-4 w-4" >
-                  <img class="mr-3 -ml-1 size-5  text-white" src="src/assets/spener.svg" alt="spener">
+                <div class="h-4 w-4 spinner"  >
+                  <img class="mr-3 -ml-1 size-5 animate-spin" src="src/assets/spinner-svgrepo-com.svg" alt="spinner">
                 </div>
               </p>
             </div>
           </article>
           <article class=" rounded-2xl h-30 bg-green-800">
             <div class="p-4">
-              <h3 class="">Quantité globale d'unités en stock</h3>
-              <p class="text-2xl" id="Quantitéglobale"></p>
+              <h3 >Quantité globale d'unités en stock</h3>
+              <p class="text-2xl" id="Quantitéglobale">
+                <div class="h-4 w-4 spinner"  >
+                  <img class="mr-3 -ml-1 size-5 animate-spin" src="src/assets/spinner-svgrepo-com.svg" alt="spinner">
+                </div>
+              </p>
             </div>
           </article>
           <article class=" rounded-2xl h-30 bg-green-800">
             <div class="p-4">
-              <h3 class="">Valeur financière totale de l'inventaire</h3>
-              <p class="text-2xl " id="totalelinventaire"></p>
+              <h3 >Valeur financière totale de l'inventaire</h3>
+              <p class="text-2xl " id="totalelinventaire">
+                <div class="h-4 w-4 spinner"  >
+                  <img class="mr-3 -ml-1 size-5 animate-spin " src="src/assets/spinner-svgrepo-com.svg" alt="spinner">
+                </div>
+              </p>
             </div>
           </article>
           <!-- weather card -->
-          <article class="rounded-2xl bg-green-800 lg:col-span-3 ">
+          <article id="spinner" class=" hidden flex justify-center items-center rounded-2xl h-84 bg-green-800 lg:col-span-3 ">
+              <div class="h-4 w-4 ">
+                  <img  class="mr-3 -ml-1 size-5 animate-spin " src="src/assets/spinner-svgrepo-com.svg" alt="spinner">
+              </div>
+              
+          </article> 
+          <article id="watherCard" class="rounded-2xl bg-green-800 lg:col-span-3 ">
             <div class="p-5">
               <!-- selecter le vile  -->
               <div class="flex justify-between  ">
@@ -72,7 +86,7 @@
                   <option value="vile">vile</option>
                 </select>
                 <p id="time">
-                  ss
+                  --:--
                 </p>
               </div>
               <div>
@@ -89,14 +103,14 @@
                     <div class="h-5 w-5">
                       <img class="h-full w-full" src="src/assets/wind-svgrepo-com.svg" alt="wind">
                     </div>
-                    <p class="block">wind </p>
+                    <p id="wind" class="block">wind </p>
                   </div>
                   <!-- precipitation -->
                   <div class="flex gap-2">
                     <div class="h-5 w-5">
                       <img class="h-full w-full" src="src/assets/rain-svgrepo-com.svg" alt="precipitation">
                     </div>
-                    <p>precipitation </p>
+                    <p id="precipitation">precipitation </p>
                   </div>
 
                   <!--Humidité  -->
@@ -104,12 +118,12 @@
                     <div class="h-5 w-5">
                       <img class="h-full w-full" src="src/assets/humidity-svgrepo-com.svg" alt="Humidité">
                     </div>
-                    <p>Humidité </p>
+                    <p id="Humidité">Humidité </p>
                   </div>
 
                 </div>
                 <div>
-                  <p class="text-5xl">50°</p>
+                  <p id="temp" class="text-5xl">0°c</p>
                 </div>
               </div>
 
@@ -143,6 +157,9 @@
           </div>
         </div>
         <div class="grid sm:grid-cols-1 lg:grid-cols-3 gap-4 p-4" id="cardContner">
+          <div class="grid grid-cols-3 bg-white h-84" >
+
+          </div>
 
 
         </div>
@@ -230,8 +247,8 @@
 
 
   <!-- form de la modification-->
-  <div class=" z-1 hidden fixed top-0 left-0 w-full h-screen bg-black/50" id="formod">
-    <form class=" relative max-w-lg  space-y-4 bg-white  p-4 " name="formod">
+  <div class=" z-1 hidden fixed top-0 left-0 w-full  h-screen bg-black/50" id="formod">
+    <form class=" relative max-w-lg mx-auto space-y-4 bg-white  p-4 " name="formod">
       <div class="absolute top-0 right-1 w-full  flex flex-row-reverse">
         <div></div>
         <button type="button" class=" hover:text-red-600 px-1 text-2xl" id="removemodForm">X</button>

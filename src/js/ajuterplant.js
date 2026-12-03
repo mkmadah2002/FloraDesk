@@ -59,9 +59,9 @@ const formValid = (form) => {
     let isvalid = true
     const quantityrg = /^(?:0|[1-9]\d*)$/
     const prixrg = /^[1-9]\d*$/
-    const category = ["Plante ornementale","Succulente","Arbre fruitier","Plante d'intérieur","Aromatique"] 
-    const exposition = ["Plein soleil","Lumière indirecte","Mi-ombre","Ombre"]
-    const watering = ["Fréquent","Modéré","Faible"]
+    const category = /Plante ornementale|Succulente|Arbre fruitier|Plante d'intérieur|Aromatique/ 
+    const exposition = /Plein soleil|Lumière indirecte|Mi-ombre|Ombre/
+    const watering = /Fréquent|Modéré|Faible/
 
     if (form.name.value.trim() == "" || form.name.value.trim().length < 5 ) {
         form.name.nextElementSibling.textContent = "Name is not valid"
@@ -71,7 +71,7 @@ const formValid = (form) => {
         form.scientificName.nextElementSibling.textContent = "Scientific Name not valid"
         isvalid = false
     }
-    if (!prixrg.test(form.prix.value.trim())  ) {
+    if (!prixrg.test(form.prix.value.trim())) {
         form.prix.nextElementSibling.textContent = "prix is not valid"
         isvalid = false
     }
@@ -79,15 +79,15 @@ const formValid = (form) => {
         form.quantity.nextElementSibling.textContent = "quantity is not valid"
         
     }
-    if (!category.includes(form.category.value.trim())) {
+    if (!category.test(form.category.value.trim())) {
         form.category.nextElementSibling.textContent = "category is not valid"
         
     }
-    if (!exposition.includes(form.exposition.value.trim())) {
+    if (!exposition.test(form.exposition.value.trim())) {
         form.exposition.nextElementSibling.textContent = "exposition is not valid"
         
     }
-    if (!watering.includes(form.watering.value.trim())) {
+    if (!watering.test(form.watering.value.trim())) {
         form.watering.nextElementSibling.textContent = "watering is not valid"        
     }
     return isvalid

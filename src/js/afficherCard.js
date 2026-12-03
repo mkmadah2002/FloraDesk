@@ -1,19 +1,31 @@
 
-
 const afficherCard = (plants)=>{
     const cardContner = document.getElementById("cardContner");
     cardContner.innerHTML=""
-    plants.forEach(plant => {
+    if (plants.length>0) {
+      plants.forEach(plant => {
       cardContner.appendChild(card(plant,plant.quantity<=5))      
-    });    
+    })
+    }else{
+      cardContner.appendChild(empty())
+    }
 
 }
 
+const empty = ()=>{
+      const emptyCard = document.createElement("div")
+      emptyCard.className = "flex justify-center text-2xl items-center col-span-3 rounded-2xl bg-white h-84 "
+      const div = document.createElement("div")
+      div.textContent="no data found"
 
+
+      emptyCard.appendChild(div)
+      return emptyCard
+}
 
 const card = ({id,image,name,scientificName,price,category,quantity},isdone)=>{
     const article = document.createElement("article");
-          article.className = "relative border border-gray-400 rounded-2xl";
+          article.className = "relative border border-gray-400 rounded-2xl bg-white";
           article.setAttribute("data-id",id)
           //imd card
     const cardImg = document.createElement("div");

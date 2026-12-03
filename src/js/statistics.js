@@ -1,4 +1,6 @@
 const statistics = (plants)=>{
+    const spinner = document.querySelectorAll(".spinner")
+    spinner.forEach((sp)=> sp.classList.add("hidden"))
     const totalderéf = document.getElementById("totalderéf")
     totalderéf.textContent = plants.filter((plant)=>plant.quantity!=0).length
     const Quantitéglobale = document.getElementById("Quantitéglobale")
