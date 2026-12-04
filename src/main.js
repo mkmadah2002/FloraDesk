@@ -13,7 +13,7 @@ import {  addonChangelis, fillselectWithCitis,} from "./js/weather";
 const main = async()=>{
     
 const plants = await setLocal.getLocalData()
-const location = Geolocation.getCurrentPosition((pos)=>console.log(pos))
+
 afficherCard(plants)
 addClickLsnerfordell(plants)
 addClickListenerForAdding(plants)
