@@ -14,4 +14,14 @@ jobs:
           run : |
              npm ci
              npm run build
-          
+   deploy:
+       needs: build
+       runs-on: ubuntu-latest
+       enviroment:
+           name: github-pages
+           url: ${{ steps.deployment.outputs.page_url }}
+
+           steps:
+           - name : deplou to github pages
+             id : deployment
+             uses: actions/deploy-pages@v4
