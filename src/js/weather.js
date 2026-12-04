@@ -77,7 +77,12 @@ const displaywether = async(e)=>{
     date.textContent = Weather.time.split("T")[0]+" "+Weather.time.split("T")[1]  
     watherCard.classList.remove("hidden")
     spinner.classList.add("hidden")
-    } catch (error) {
+    const advice = document.getElementById("advice")
+    .textContent =  Weather.precipitation_probability > 10 ? "N'oublie pas ton parapluie !" 
+                    :  Weather.temperature >29 ? "N'oublie pas de rester hydraté."
+                    :  Weather.temperature <20 ? "N'oublie pas ton manteau." :  "it a beautiful day"
+    } 
+    catch (error) {
     
     }
 
