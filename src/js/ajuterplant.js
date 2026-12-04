@@ -1,4 +1,5 @@
 import afficherCard from "./afficherCard"
+import setLocal from "./setLocal"
 import statistics from "./statistics"
 
 const ajuterPlant = (e,form,plants)=>{
@@ -17,6 +18,7 @@ const ajuterPlant = (e,form,plants)=>{
         )
         plants.push(newplant)
         afficherCard(plants)
+        setLocal.setLocaldata(plants)
         statistics(plants)
         hideAjuterform()
         

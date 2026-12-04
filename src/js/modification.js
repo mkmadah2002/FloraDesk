@@ -1,5 +1,8 @@
 import afficherCard from "./afficherCard"
 import { formValid } from "./ajuterplant"
+import setLocal from "./setLocal"
+import statistics from "./statistics"
+
 
 const showmodform = (e,plants)=>{
     if(e.target.id ==="modifier"){
@@ -34,13 +37,15 @@ const modifierplant = (e,plants,form)=>{
         const modplant = plants.find((plant)=> plant.id === form.dataset.id )
     modplant.name = form.name.value;
     modplant.scientificName = form.scientificName.value
-    modplant.price = form.prix.value;
+    modplant.price = Number(form.prix.value);
     modplant.category = form.category.value;
-    modplant.quantity = form.quantity.value;
+    modplant.quantity = Number(form.quantity.value);
     modplant.watering = form.watering.value;
     modplant.exposition = form.exposition.value;
     hidemodeform()
     afficherCard(plants)
+    statistics(plants)
+    setLocal.setLocaldata(plants)
     }
 }
 

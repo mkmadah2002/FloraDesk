@@ -1,6 +1,6 @@
-
 import afficherCard from "./afficherCard";
-
+import setLocal from "./setLocal";
+import statistics from "./statistics";
 const showDeleat = (e)=>{
     if(e.target.id ==="supprimer"){
         const id = e.target.closest('[data-id]').dataset.id
@@ -22,6 +22,8 @@ const deletePlant =(e,plants)=>{
     const id = e.target.closest("[data-id]").dataset.id
     plants.splice(plants.findIndex((plant)=>plant.id ===id),1);
     afficherCard(plants)
+    statistics(plants)
+    setLocal.setLocaldata(plants)
     hideDeleat()
     
 }
