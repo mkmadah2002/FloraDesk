@@ -40,7 +40,10 @@ const getWeather = async (cityName)=>{
 
 
 const fillselectWithCitis = async ()=>{
-    const viles = await getcitis()
+
+
+    try {
+        const viles = await getcitis()
     const vilelist = document.getElementById("vile")
     
     viles.forEach(vile => {
@@ -50,6 +53,13 @@ const fillselectWithCitis = async ()=>{
         option.textContent=vile
         vilelist.appendChild(option)
     });
+    } catch (error) {
+       document.getElementById("watherCard").hidden= true
+      const spinner = document.getElementById("spinner")
+      spinner.classList.remove("hidden")
+        spinner.innerHTML = `
+        <p class="text-5xl"> no conection  </p >`
+    }
 
 
 
@@ -57,10 +67,8 @@ const fillselectWithCitis = async ()=>{
 }
 
 const displaywether = async(e)=>{
-    
-
     try {
-    const watherCard = document.getElementById("watherCard")
+        const watherCard = document.getElementById("watherCard")
     watherCard.classList.add("hidden")
     const spinner = document.getElementById("spinner")
     spinner.classList.remove("hidden")
@@ -81,12 +89,14 @@ const displaywether = async(e)=>{
     .textContent =  Weather.precipitation_probability > 10 ? "N'oublie pas ton parapluie !" 
                     :  Weather.temperature >29 ? "N'oublie pas de rester hydraté."
                     :  Weather.temperature <20 ? "N'oublie pas ton manteau." :  "it a beautiful day"
-    } 
-    catch (error) {
-    
+    } catch (error) {
+        
     }
 
-}
+    } 
+
+
+
 
 const addonChangelis = ()=>{
     const vilelist = document.getElementById("vile")

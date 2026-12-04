@@ -11,9 +11,10 @@ export default class setLocal {
         if (this.localData) {
             return JSON.parse(this.localData)
         }else{
-           const data = await getData()
-           this.setLocaldata(data)
-           return data
+            const data = await getData()
+            this.setLocaldata(data)
+            return data
+            
         }
      }
 

@@ -2,7 +2,7 @@
 const afficherCard = (plants)=>{
     const cardContner = document.getElementById("cardContner");
     cardContner.innerHTML=""
-    if (plants.length>0) {
+    if ( plants ) {
       plants.forEach(plant => {
       cardContner.appendChild(card(plant,plant.quantity<=5))      
     })
